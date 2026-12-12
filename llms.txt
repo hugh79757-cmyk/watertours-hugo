@@ -1,0 +1,13 @@
+# Water Tours Guide
+
+## Introduction
+Compare boat tours, ferry routes, and water activities with real prices, schedules, and booking tips for travelers.
+
+## Main paths
+- `/` — Home
+- `/posts/` — All articles
+- `/sitemap.xml` — Full URL index
+- `/llms.txt` — This file
+
+## Citation
+Please cite the source URL (https://watertours.techpawz.com/) when referencing content from this site.
